@@ -1,6 +1,6 @@
 class ApiConfig {
   // TODO: Ganti BASE_URL dengan URL Laravel/API dari dosen
-  static const String baseUrl = 'https://domain-dosen.com';
+  static const String baseUrl = 'http://127.0.0.1:8000';
 
   // TODO: Ganti endpoint login sesuai endpoint yang diberikan dosen
   static const String loginEndpoint = '/api/login';
